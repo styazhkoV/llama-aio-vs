@@ -1,0 +1,269 @@
+Структура папок
+Серийный номер тома: A4A9-84C6
+C:.
+|   .gitignore
+|   Makefile
+|   package-lock.json
+|   package.json
+|   README.md
+|   tsconfig.json
+|   tsconfig.test.json
+|   
++---.github
+|   |   copilot-instructions.md
+|   |   
+|   \---skills
+|       +---ba
+|       |       SKILL.md
+|       |       
+|       \---sa
+|               SKILL.md
+|               
++---.vscode
+|       launch.json
+|       
++---benchmarks
+|   \---glimmer-1.5
+|           Glimmer-1.5-benchmark.html
+|           measurements.csv
+|           
++---docs
+|       model-profile-candidates.md
+|       model-profiles.md
+|       performance-settings.md
+|       remote-catalog-audit.md
+|       review-2026-09-progress.html
+|       runtime-audit-2026-10-27.md
+|       Архитектура двух агентов и системные промпты.md
+|       Ограничения 8 ГБ VRAM и выбор моделей для генерации кода.md
+|       Оптимальный запуск llama-server.md
+|       Разбор проблемReaderAI и кастомное расширение VS Code.md
+|       Шпаргалка по командам macOS и PowerShell.md
+|       
++---media
+|       github-social.png
+|       icon.png
+|       llama-aio-activity.svg
+|       llama-aio-model.svg
+|       llama-aio-model.woff2
+|       memory-fixes.png
+|       pending-changes.png
+|       sidebar-overview.png
+|       sidebar-performance.png
+|       
++---packages
+|   +---core
+|   |   |   package.json
+|   |   |   tsconfig.json
+|   |   |   tsconfig.test.json
+|   |   |   
+|   |   +---prompt-replacements
+|   |   |       default-prompt-replacements.json
+|   |   |       
+|   |   +---src
+|   |   |       attachmentCandidates.ts
+|   |   |       chatClient.ts
+|   |   |       chatStream.ts
+|   |   |       config.ts
+|   |   |       contextBreakdown.ts
+|   |   |       dflash.ts
+|   |   |       downloadManager.ts
+|   |   |       events.ts
+|   |   |       execRunner.ts
+|   |   |       externalTerminal.ts
+|   |   |       ggufMetadata.ts
+|   |   |       glimmerProfile.ts
+|   |   |       gpuInfo.ts
+|   |   |       gpuSplit.ts
+|   |   |       hfLicense.ts
+|   |   |       httpDownload.ts
+|   |   |       huggingFace.ts
+|   |   |       index.ts
+|   |   |       installSwap.ts
+|   |   |       launchLock.ts
+|   |   |       llamaBuildRequirements.ts
+|   |   |       llamaFeatures.ts
+|   |   |       llamaInstaller.ts
+|   |   |       llamaTimings.ts
+|   |   |       localApiKey.ts
+|   |   |       localServers.ts
+|   |   |       loraAdapter.ts
+|   |   |       memoryEstimate.ts
+|   |   |       memoryView.ts
+|   |   |       modelLibrary.ts
+|   |   |       modelModes.ts
+|   |   |       modelPickerInfo.ts
+|   |   |       nixCompat.ts
+|   |   |       overthinkingBias.ts
+|   |   |       paths.ts
+|   |   |       perfStats.ts
+|   |   |       processIdentity.ts
+|   |   |       processManager.ts
+|   |   |       promptReplacer.ts
+|   |   |       recommendSettings.ts
+|   |   |       remoteServer.ts
+|   |   |       rocmRuntime.ts
+|   |   |       serverArgs.ts
+|   |   |       serverHttp.ts
+|   |   |       serverUrl.ts
+|   |   |       settings.ts
+|   |   |       settingsDiff.ts
+|   |   |       sseStream.ts
+|   |   |       streamTextGate.ts
+|   |   |       syclRuntime.ts
+|   |   |       toolCallGuard.ts
+|   |   |       toolResultText.ts
+|   |   |       types.ts
+|   |   |       webUiGateway.ts
+|   |   |       wikipediaLookup.ts
+|   |   |       xmlToolCalls.ts
+|   |   |       
+|   |   \---test
+|   |       |   attachmentCandidates.test.ts
+|   |       |   chatStream.test.ts
+|   |       |   chatTemplate.test.ts
+|   |       |   config.test.ts
+|   |       |   contextBreakdown.test.ts
+|   |       |   deviceOrderConsistency.test.ts
+|   |       |   dflash.test.ts
+|   |       |   downloadManager.test.ts
+|   |       |   downloadPaths.test.ts
+|   |       |   execRunner.test.ts
+|   |       |   externalPle.test.ts
+|   |       |   externalTerminal.test.ts
+|   |       |   ggufMetadata.test.ts
+|   |       |   glimmerProfile.test.ts
+|   |       |   gpuDetect.test.ts
+|   |       |   gpuInfo.test.ts
+|   |       |   gpuSplit.test.ts
+|   |       |   helpers.ts
+|   |       |   httpDownload.test.ts
+|   |       |   huggingFaceHttp.test.ts
+|   |       |   huggingFaceList.test.ts
+|   |       |   installer.test.ts
+|   |       |   installSwap.test.ts
+|   |       |   launchCancel.test.ts
+|   |       |   launchLock.test.ts
+|   |       |   llamaBuildRequirements.test.ts
+|   |       |   llamaFeatures.test.ts
+|   |       |   llamaTimings.test.ts
+|   |       |   localApiKey.test.ts
+|   |       |   localServers.test.ts
+|   |       |   loraAdapter.test.ts
+|   |       |   loraScales.test.ts
+|   |       |   memoryEstimate.test.ts
+|   |       |   memoryView.test.ts
+|   |       |   mmproj.test.ts
+|   |       |   modelLibrary.test.ts
+|   |       |   modelModes.test.ts
+|   |       |   modelPickerInfo.test.ts
+|   |       |   modelProfiles.test.ts
+|   |       |   mtpDraft.test.ts
+|   |       |   nixCompat.test.ts
+|   |       |   normalizeSettings.test.ts
+|   |       |   overthinkingBias.test.ts
+|   |       |   performanceFlags.test.ts
+|   |       |   performanceLaunch.test.ts
+|   |       |   perfStats.test.ts
+|   |       |   processIdentity.test.ts
+|   |       |   profileExplain.test.ts
+|   |       |   recommendSettings.test.ts
+|   |       |   remoteCatalogs.test.ts
+|   |       |   remoteFit.test.ts
+|   |       |   remoteModelId.test.ts
+|   |       |   remotePle.test.ts
+|   |       |   remoteServer.test.ts
+|   |       |   rocmRuntime.test.ts
+|   |       |   runtimeDevices.test.ts
+|   |       |   serverArgs.test.ts
+|   |       |   serverHttp.test.ts
+|   |       |   serverStatus.test.ts
+|   |       |   settingsSelection.test.ts
+|   |       |   streamDecode.test.ts
+|   |       |   streamTextGate.test.ts
+|   |       |   syclRuntime.test.ts
+|   |       |   toolCallGuard.test.ts
+|   |       |   toolResultText.test.ts
+|   |       |   unattendedInstall.test.ts
+|   |       |   webUiGateway.test.ts
+|   |       |   wikipediaLookup.test.ts
+|   |       |   xmlToolCalls.test.ts
+|   |       |   
+|   |       \---fixtures
+|   |               remote-model-catalogs.json
+|   |               
+|   +---tui
+|   |   |   package.json
+|   |   |   tsconfig.json
+|   |   |   
+|   |   +---src
+|   |   |       app.ts
+|   |   |       loadForm.ts
+|   |   |       main.ts
+|   |   |       memBars.ts
+|   |   |       remotePoll.ts
+|   |   |       services.ts
+|   |   |       theme.ts
+|   |   |       
+|   |   \---test
+|   |           remotePoll.test.mjs
+|   |           
+|   \---vscode
+|       |   .vscodeignore
+|       |   esbuild.mjs
+|       |   LICENSE
+|       |   package.json
+|       |   tsconfig.json
+|       |   tsconfig.webview.json
+|       |   tsconfig.webview.strict.json
+|       |   
+|       +---scripts
+|       |       check-webview.cjs
+|       |       sidebar-harness.cjs
+|       |       
+|       +---src
+|       |   |   chatProvider.ts
+|       |   |   copilotChatPrompt.ts
+|       |   |   downloadStatus.ts
+|       |   |   extension.ts
+|       |   |   huggingFace.ts
+|       |   |   inlineAutocomplete.ts
+|       |   |   modelPicker.ts
+|       |   |   perfTarget.ts
+|       |   |   reasoningControl.ts
+|       |   |   serverDiagnostics.ts
+|       |   |   settingsView.ts
+|       |   |   wikipediaTool.ts
+|       |   |   
+|       |   \---webview
+|       |           api.ts
+|       |           format.ts
+|       |           gpuSplit.ts
+|       |           library.ts
+|       |           perfChart.ts
+|       |           protocol.ts
+|       |           sidebar.css
+|       |           sidebar.html
+|       |           sidebar.ts
+|       |           
+|       \---test
+|               chatProvider.test.cjs
+|               format.test.cjs
+|               huggingFace.test.cjs
+|               inlineAutocomplete.test.cjs
+|               library.test.cjs
+|               perfTarget.test.cjs
+|               serverDiagnostics.test.cjs
+|               settingsView.test.cjs
+|               
+\---scripts
+    |   model-profile-sources.json
+    |   package-tui.mjs
+    |   package-vsix.mjs
+    |   verify-copilot-sdk-bridge.cjs
+    |   verify-model-templates.py
+    |   verify-remote-catalogs.py
+    |   
+    \---__pycache__
+            verify-model-templates.cpython-313.pyc
+            

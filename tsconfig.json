@@ -7,13 +7,14 @@
     "rootDir": "src",
     "sourceMap": true,
     "strict": true,
-    "esModuleInterop": true,
+  
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "moduleResolution": "node",
+    "ignoreDeprecations": "6.0",
     "resolveJsonModule": true,
     "declaration": true
   },
   "include": ["src/**/*"],
-  "exclude": ["node_modules", "out", "out-test", "src/test"]
+  "exclude": ["node_modules", "out", "out-test", "src/test", "src"]
 }
